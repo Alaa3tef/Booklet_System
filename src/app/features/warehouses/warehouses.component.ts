@@ -10,7 +10,7 @@ import { InputGroupAddonModule } from 'primeng/inputgroupaddon';
 import { MenuModule, Menu } from 'primeng/menu';
 import { MenuItem, MessageService } from 'primeng/api';
 
-import { Warehouse } from './interfaces/warehouse';
+import { Warehouse } from './interfaces/Warehouse';
 import { WarehouseService } from './service/warehouse.service';
 
 interface WarehouseForm { code: string; name: string; }

@@ -4,7 +4,7 @@ import { Observable } from 'rxjs';
 import { AppConfigService } from '../../../shared/services/app-config.service';
 import {
   ApiResponse, Warehouse, WarehouseRequest, WarehousesResponse
-} from '../interfaces/warehouse';
+} from '../interfaces/Warehouse';
 
 @Injectable({ providedIn: 'root' })
 export class WarehouseService {
